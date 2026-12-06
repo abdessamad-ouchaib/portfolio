@@ -423,6 +423,39 @@ footer{text-align:center;padding:2rem;color:var(--muted);font-size:0.7rem;font-f
       </div>
     </div>
 
+    <!-- HEART DISEASE ML -->
+    <div class="proj-card reveal" style="border-color:rgba(244,63,94,0.25);">
+      <div class="proj-num">PROJECT — 007</div>
+      <span class="proj-badge" style="background:linear-gradient(90deg,rgba(244,63,94,0.15),rgba(124,92,252,0.1));border:1px solid rgba(244,63,94,0.35);color:#fb7185;">✦ Projet Personnel — Machine Learning &amp; Data Science</span>
+      <div class="proj-title">Heart Disease ML — Prédiction du Risque Cardiaque</div>
+      <div class="proj-desc">Projet de data science de bout en bout : à partir du jeu de données UCI Heart Disease (Cleveland), un modèle de machine learning estime le risque de maladie cardiaque. Les données sont stockées dans MongoDB, servies par une API FastAPI et explorées via un dashboard Streamlit interactif.</div>
+      <div class="proj-details">
+        <div class="proj-detail"><strong>Données :</strong> UCI Heart Disease (Cleveland) — 303 patients, 13 variables cliniques (âge, tension, cholestérol, fréquence cardiaque max...), stockés dans <strong>MongoDB</strong> (collections patients et predictions)</div>
+        <div class="proj-detail"><strong>Méthode rigoureuse :</strong> séparation train/test stratifiée (242 / 61) avant tout traitement, pipeline scikit-learn (imputation, standardisation, one-hot) sans fuite de données, validation croisée stratifiée à 5 plis</div>
+        <div class="proj-detail"><strong>Comparaison de 4 modèles :</strong> baseline, régression logistique, arbre de décision, Random Forest — modèle retenu : régression logistique (AUC en validation croisée : 0.90)</div>
+        <div class="proj-detail"><strong>Résultats sur le jeu de test :</strong> AUC 0.966 · rappel 0.929 · précision 0.839 · F1 0.881 — jeu de test utilisé une seule fois, en fin de projet</div>
+        <div class="proj-detail"><strong>Explicabilité SHAP :</strong> importance globale des variables et explication de la prédiction pour un patient donné</div>
+        <div class="proj-detail"><strong>API REST FastAPI :</strong> routes /health, /stats, /patients, /predict et /predictions — chaque prédiction est enregistrée dans MongoDB avec sa date</div>
+        <div class="proj-detail"><strong>Dashboard Streamlit (5 pages) :</strong> tableau de bord, analyse des données, prédiction du risque, consultation de la base MongoDB, à propos — avec mode de secours local si l'API est hors ligne</div>
+      </div>
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">pandas</span>
+        <span class="tag">SHAP</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span>
+        <span class="tag">Plotly</span><span class="tag">MongoDB</span><span class="tag">Docker</span>
+      </div>
+      <div class="proj-result" style="background:rgba(244,63,94,0.07);border:1px solid rgba(244,63,94,0.25);color:#fb7185;">✦ Pipeline ML complet — données → modèle → API → dashboard · AUC 0.966 sur le jeu de test</div>
+      <div class="proj-links">
+        <!-- Après le déploiement, décommentez et remplacez par vos vraies URL :
+        <a href="https://VOTRE-APP.onrender.com" target="_blank" class="proj-link pl-green">❤️ Tester le dashboard</a>
+        <a href="https://VOTRE-API.onrender.com/docs" target="_blank" class="proj-link pl-green">📡 API (Swagger)</a>
+        -->
+        <a href="https://github.com/abdessamad-ouchaib/Heart-Disease-ML" target="_blank" class="proj-link pl-purple">🐙 GitHub</a>
+      </div>
+      <div style="margin-top:10px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.05);border-radius:8px;padding:9px 12px;font-family:'DM Mono',monospace;font-size:0.68rem;color:var(--muted);line-height:1.8;">
+        <span style="color:#fb7185;">Pédagogique :</span> outil d'apprentissage, ne remplace pas un avis médical &nbsp;|&nbsp; <span style="color:var(--accent);">Source :</span> UCI Cleveland
+      </div>
+    </div>
+
   </div>
 
   </div>
@@ -503,6 +536,26 @@ footer{text-align:center;padding:2rem;color:var(--muted);font-size:0.7rem;font-f
   <h2 class="s-title">Mon <span class="dim">parcours académique</span></h2>
   <div class="diplome-grid">
 
+    <!-- Master BIAM card (en cours) -->
+    <div class="diplome-card reveal" style="border-color:rgba(124,92,252,0.35);">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+        <div style="width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,rgba(124,92,252,0.25),rgba(0,229,160,0.2));border:1px solid rgba(124,92,252,0.4);display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;">🧬</div>
+        <div>
+          <div style="font-size:0.62rem;color:#a78bfa;font-family:'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;">USMBA — Fès</div>
+          <div style="font-size:0.68rem;color:var(--muted);font-family:'DM Mono',monospace;">FSDM · Inscrit 2026-2027</div>
+        </div>
+      </div>
+      <span style="display:inline-flex;align-items:center;gap:6px;background:rgba(0,229,160,0.1);border:1px solid rgba(0,229,160,0.3);color:var(--accent);border-radius:100px;padding:3px 12px;font-size:0.65rem;font-family:'DM Mono',monospace;margin-bottom:10px;"><span class="hero-dot"></span> Formation en cours</span>
+      <div style="font-size:1rem;font-weight:800;margin-bottom:6px;">Master BIAM</div>
+      <div style="color:#a78bfa;font-weight:700;font-size:0.85rem;margin-bottom:10px;">Bioinformatique et IA pour la médecine de précision</div>
+      <div style="font-size:0.8rem;color:var(--muted);line-height:1.65;margin-bottom:14px;">
+        Master actuel à la <strong style="color:var(--text);">Faculté des Sciences Dhar El Mahraz (FSDM)</strong> de Fès — Université Sidi Mohamed Ben Abdellah, année universitaire <strong style="color:var(--accent);">2026-2027</strong>. Formation à la croisée de la bioinformatique, de l'intelligence artificielle et de la médecine de précision. Projet personnel réalisé en parallèle : <strong style="color:var(--accent);">Heart Disease ML</strong>.
+      </div>
+      <div class="tags" style="margin-bottom:12px;">
+        <span class="tag">Bioinformatique</span><span class="tag">Intelligence Artificielle</span><span class="tag">Médecine de précision</span><span class="tag">2026-2027</span>
+      </div>
+    </div>
+
     <!-- Licence card -->
     <div class="diplome-card reveal" style="border-color:rgba(0,229,160,0.2);">
       <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
@@ -525,10 +578,14 @@ footer{text-align:center;padding:2rem;color:var(--muted);font-size:0.7rem;font-f
     <!-- Timeline card -->
     <div class="diplome-card reveal" style="border-color:rgba(124,92,252,0.2);">
       <div style="font-size:0.65rem;color:var(--accent);font-family:'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;">Chronologie</div>
-      <div style="font-size:1rem;font-weight:800;margin-bottom:16px;">Années d'études — Faculté des Sciences</div>
+      <div style="font-size:1rem;font-weight:800;margin-bottom:16px;">Parcours d'études — Rabat &amp; Fès</div>
       <div class="timeline">
         <div class="tl-item">
-          <div class="tl-dot" style="background:var(--accent);"></div>
+          <div class="tl-dot" style="background:var(--accent);animation:pulse 2s infinite;"></div>
+          <div><div class="tl-year">2026-2027 · en cours</div><div class="tl-title">Master BIAM</div><div class="tl-sub">Bioinformatique et IA pour la médecine de précision · FSDM Fès (USMBA)</div></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot" style="background:#6b6b80;"></div>
           <div><div class="tl-title">SMI — 3ème Année (Licence)</div><div class="tl-sub">Sciences Mathématiques et Informatique</div></div>
         </div>
         <div class="tl-item">
