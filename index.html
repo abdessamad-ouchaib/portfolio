@@ -205,7 +205,7 @@ footer{text-align:center;padding:2rem;color:var(--muted);font-size:0.7rem;font-f
   <p class="hero-desc">Développeur Back-End spécialisé en Java / Spring Boot &amp; Angular.<br>Passionné par la Data Science, les APIs REST et le cloud.<br>Licence en Sciences Mathématiques et Informatique — UM5 Rabat.</p>
   <div class="hero-stats">
     <div><div class="stat-num">8+</div><div class="stat-label">certifications</div></div>
-    <div><div class="stat-num">3</div><div class="stat-label">projets déployés</div></div>
+    <div><div class="stat-num">7</div><div class="stat-label">projets</div></div>
     <div><div class="stat-num">6+</div><div class="stat-label">technologies</div></div>
   </div>
   <div class="hero-cta">
@@ -399,13 +399,13 @@ footer{text-align:center;padding:2rem;color:var(--muted);font-size:0.7rem;font-f
       <div class="proj-num">PROJECT — 006</div>
       <span class="proj-badge" style="background:linear-gradient(90deg,rgba(34,197,94,0.15),rgba(56,189,248,0.1));border:1px solid rgba(34,197,94,0.35);color:#22c55e;">✦ Projet Familial — Application Métier Full-Stack PWA</span>
       <div class="proj-title">Trans Commerce TAHA — Plateforme de Gestion Transport</div>
-      <div class="proj-desc">Application métier complète développée pour la société familiale de transport de mon père — Trans Commerce TAHA (Témara, Maroc). La société transporte des farines et dérivés pour les groupes TRIA et Maymouna (filiales de Forafric), depuis leurs points de charge à Casablanca (Aïn Sebaâ · Had Soualem · Maymouna Casablanca), gérée par mon père et deux chauffeurs. La plateforme centralise la gestion des factures, employés, clients et produits, avec messagerie temps réel responsable ↔ chauffeurs, déployée en Progressive Web App installable sur mobile et PC.</div>
+      <div class="proj-desc">Application de gestion pour une PME de transport familiale, développée sur mesure pour l'entreprise de mon père (Maroc). La plateforme centralise la gestion des factures, employés, clients et produits, avec messagerie temps réel responsable ↔ chauffeurs, déployée en Progressive Web App installable sur mobile et PC.</div>
       <div class="proj-details">
         <div class="proj-detail"><strong>Pipeline de déploiement multi-services :</strong> code source sur <strong>GitHub</strong> → base de données <strong>PostgreSQL sur Neon</strong> (serverless, connexion directe SSL) → backend Node.js/Express sur <strong>Render</strong> → frontend React 18 sur <strong>Vercel</strong> — chaque push redéploie automatiquement sans intervention manuelle</div>
         <div class="proj-detail"><strong>Pourquoi Node.js et non Spring Boot :</strong> Render Free offre 512 MB de RAM partagée — Spring Boot consomme 300-500 MB au démarrage, incompatible avec le plan gratuit. Node.js utilise ~50 MB et démarre en moins d'1 seconde, avec une intégration Socket.io native bien plus simple</div>
         <div class="proj-detail"><strong>Gestion des factures avec transactions SQL :</strong> création de facture et lignes produits en une seule transaction (BEGIN / COMMIT / ROLLBACK) — colonne total_ligne calculée automatiquement par PostgreSQL (GENERATED ALWAYS AS quantite_sacs * prix_unitaire STORED), statistiques dashboard en une requête SQL avec FILTER (WHERE statut=...)</div>
         <div class="proj-detail"><strong>Messagerie temps réel Socket.io :</strong> chat instantané entre le responsable et les chauffeurs — chaque utilisateur identifié par userId_role (pas l'ID RH), messages persistés en PostgreSQL, clé de conversation symétrique (ordre alphabétique fixe) pour éviter les doublons de tiroirs, support multi-onglets</div>
-        <div class="proj-detail"><strong>7 tables PostgreSQL reliées :</strong> users · employés · clients · produits (farines TRIA / Maymouna / Dalia…) · factures · lignes_facture · messages — authentification JWT bcryptjs multi-rôles (responsable / chauffeur), routes admin protégées par middleware, token 7 jours</div>
+        <div class="proj-detail"><strong>7 tables PostgreSQL reliées :</strong> users · employés · clients · produits · factures · lignes_facture · messages — authentification JWT bcryptjs multi-rôles (responsable / chauffeur), routes admin protégées par middleware, token 7 jours</div>
         <div class="proj-detail"><strong>Progressive Web App (PWA) installable :</strong> manifest.json + Service Worker + 10 tailles d'icônes — installable sur Android (Chrome), iPhone (Safari), PC (Chrome/Edge) comme une application native, mode hors-ligne partiel pour les assets statiques, cache versionné pour éviter les données obsolètes</div>
       </div>
       <div class="tags">
@@ -490,9 +490,9 @@ footer{text-align:center;padding:2rem;color:var(--muted);font-size:0.7rem;font-f
       <div class="cert-courses">SQL · Tableau · Python · Data Analysis</div>
       <span class="cert-btn">📄 Voir le certificat</span>
     </div>
-    <div class="cert-card reveal" onclick="openPDF('azure','Microsoft Azure AZ-900')">
+    <div class="cert-card reveal" onclick="openPDF('azure','Microsoft Azure AZ-900 Exam Prep')">
       <div class="cert-org">Microsoft</div>
-      <div class="cert-name">Azure Fundamentals AZ-900</div>
+      <div class="cert-name">Azure Fundamentals AZ-900 Exam Prep</div>
       <div class="cert-date">Mai 2026 · 4 cours</div>
       <div class="cert-courses">Cloud · Azure Services · Sécurité · Gouvernance</div>
       <span class="cert-btn">📄 Voir le certificat</span>
